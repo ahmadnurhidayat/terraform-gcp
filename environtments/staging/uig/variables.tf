@@ -1,0 +1,15 @@
+variable "project_id" {}
+variable "region" {}
+variable "zone" {}
+variable "host_project_id" {}
+variable "vpc_network" {}
+variable "subnet" {}
+variable "group_name" {}
+variable "instance_names" {}
+variable "machine_type" {}
+variable "vm_provision_model" {}
+variable "image_family" {}
+variable "image_project" {}
+variable "disk_type" {}
+variable "disk_size" {}
+variable "enable_snapshot_on_destroy" {}

@@ -1,0 +1,11 @@
+variable "project_id" {}
+variable "region" {}
+variable "host_project_id" {}
+variable "vpc_network" {}
+variable "subnet" {}
+variable "cluster_name" {}
+variable "cluster_version" {}
+variable "cluster_secondary_range_name" {}
+variable "services_secondary_range_name" {}
+variable "service_account_email" {}
+variable "node_pools" {}
